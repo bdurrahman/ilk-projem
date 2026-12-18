@@ -11,3 +11,6 @@ GitHub'ı öğrenmek için açtığım ilk deneme projem.
 - Commit yapmak
 ## İletişim
 GitHub: https://github.com/bdurrahman
+## Hobilerim
+- İHA (drone) yapmak
+- Mühendislik
